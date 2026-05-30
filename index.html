@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Luo Wanchen | 3D Animator Portfolio</title>
+  <!-- 全球CDN资源 - 确保英国可访问 -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#D4AF37', // 金色主色调
+            secondary: '#1A1A2E', // 深蓝色背景
+            dark: '#0F0F1A',
+            light: '#EAEAEA',
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+        },
+      }
+    }
+  </script>
+  <style type="text/tailwindcss">
+    @layer utilities {
+      .text-shadow {
+        text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+      }
+      .bg-gradient-hero {
+        background: linear-gradient(to bottom, rgba(15,15,26,0.9), rgba(26,26,46,0.95)), url('https://picsum.photos/id/1045/1920/1080');
+        background-size: cover;
+        background-position: center;
+      }
+      .card-hover {
+        transition: all 0.3s ease;
+      }
+      .card-hover:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 20px 25px -5px rgba(212, 175, 55, 0.1), 0 10px 10px -5px rgba(212, 175, 55, 0.04);
+      }
+      .scroll-smooth {
+        scroll-behavior: smooth;
+      }
+    }
+  </style>
+</head>
+
+<body class="bg-dark text-light scroll-smooth">
+  <!-- 导航栏 -->
+  <nav class="fixed w-full bg-dark/90 backdrop-blur-md z-50 border-b border-primary/20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between h-16 items-center">
+        <div class="flex-shrink-0">
+          <span class="text-primary font-bold text-xl">Luo Wanchen</span>
+        </div>
+        <div class="hidden md:block">
+          <div class="ml-10 flex items-center space-x-8">
+            <a href="#home" class="text-light hover:text-primary transition-colors">Home</a>
+            <a href="#about" class="text-light hover:text-primary transition-colors">About</a>
+            <a href="#project" class="text-light hover:text-primary transition-colors">Project</a>
+            <a href="#process" class="text-light hover:text-primary transition-colors">Process</a>
+            <a href="#skills" class="text-light hover:text-primary transition-colors">Skills</a>
+            <a href="#contact" class="text-light hover:text-primary transition-colors">Contact</a>
+          </div>
+        </div>
+        <!-- 移动端菜单按钮 -->
+        <div class="md:hidden">
+          <button type="button" class="text-light hover:text-primary">
+            <i class="fa fa-bars text-xl"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 英雄区域 -->
+  <header id="home" class="bg-gradient-hero min-h-screen flex items-center justify-center text-center">
+    <div class="max-w-4xl mx-auto px-4 py-20">
+      <h1 class="text-[clamp(2.5rem,6vw,4.5rem)] font-bold text-primary text-shadow mb-4">
+        Tale of Two Sages: Shadow
+      </h1>
+      <p class="text-[clamp(1.1rem,2vw,1.5rem)] mb-8 max-w-3xl mx-auto">
+        A 3D animated short film exploring the conflict and integration of Buddhism and Taoism during the Northern Wei Dynasty
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="#project" class="bg-primary text-dark px-8 py-3 rounded-lg font-semibold hover:bg-primary/90 transition-colors">
+          View Project
+        </a>
+        <a href="https://youtu.be/X2MBkithsWw?si=rx6KAvPkdztp7_TS" target="_blank" class="border border-primary text-primary px-8 py-3 rounded-lg font-semibold hover:bg-primary/10 transition-colors">
+          <i class="fa fa-play-circle mr-2"></i> Watch Animation
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- 关于我 -->
+  <section id="about" class="py-20 bg-secondary">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-16 text-primary">About Me</h2>
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+        <div>
+          <h3 class="text-2xl font-bold mb-4">3D Animator & Storyteller</h3>
+          <p class="mb-4 text-gray-300">
+            I am a recent graduate from De Montfort University, specialising in 3D animation. My passion lies in creating compelling narratives through the medium of 3D animation, particularly stories that explore cultural and historical themes.
+          </p>
+          <p class="mb-4 text-gray-300">
+            My final year project, "Tale of Two Sages: Shadow," is a culmination of my skills in character modelling, texturing, rigging, animation, and post-production. The project draws inspiration from the historical conflict between Buddhism and Taoism in ancient China.
+          </p>
+          <p class="text-gray-300">
+            <strong>University:</strong> De Montfort University School of Animation<br>
+            <strong>Specialism:</strong> 3D Animation<br>
+            <strong>Supervisor:</strong> Dakota Wright
+          </p>
+        </div>
+        <div class="bg-dark/50 p-8 rounded-xl border border-primary/20">
+          <h3 class="text-xl font-bold mb-6 text-primary">Education</h3>
+          <div class="mb-6">
+            <h4 class="font-bold">BA (Hons) 3D Animation</h4>
+            <p class="text-gray-400">De Montfort University, Leicester, UK</p>
+            <p class="text-gray-400">2022 - 2025</p>
+          </div>
+          <h3 class="text-xl font-bold mb-6 text-primary">Contact</h3>
+          <p class="mb-2"><i class="fa fa-envelope mr-2 text-primary"></i> 229874832@qq.com</p>
+          <p class="mb-2"><i class="fa fa-phone mr-2 text-primary"></i> +86 18816469128 (CN)</p>
+          <p><i class="fa fa-phone mr-2 text-primary"></i> +44 07421038306 (UK)</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 项目详情 -->
+  <section id="project" class="py-20 bg-dark">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-16 text-primary">The Project</h2>
+      
+      <!-- 视频展示 -->
+      <div class="mb-20">
+        <h3 class="text-2xl font-bold mb-8 text-center">Final Animation</h3>
+         <div class="aspect-video bg-black rounded-xl overflow-hidden border border-primary/20">
+           <iframe 
+               width="100%" 
+               height="100%" 
+               src="//player.bilibili.com/player.html?isOutside=true&aid=116666008607488&bvid=BV16QVj6UEtu&cid=38733614741&p=1" 
+               scrolling="no" 
+               border="0" 
+               frameborder="no" 
+               framespacing="0" 
+               allowfullscreen="true">
+            </iframe>
+          </div>
+        <p class="text-center mt-4 text-gray-400">
+          <a href="https://www.bilibili.com/video/BV16QVj6UEtu/" target="_blank" class="text-primary hover:underline">
+             Watch on Bilibili
+          </a>
+        </p>
+      </div>
+
+      <!-- 项目概述 -->
+      <div class="grid md:grid-cols-2 gap-12 mb-20">
+        <div>
+          <h3 class="text-2xl font-bold mb-6 text-primary">Project Overview</h3>
+          <p class="mb-4 text-gray-300">
+            "Tale of Two Sages: Shadow" is a 3.5-minute 3D animated short film set during the Northern Wei Dynasty, a period of intense conflict between Buddhism and Taoism in China.
+          </p>
+          <p class="mb-4 text-gray-300">
+            The story follows Xuanming, a Taoist priest, and Huijue, a Buddhist monk, who were once brothers but find themselves on opposite sides of a religious war. When Emperor Taiwu issues an edict to destroy Buddhism, Xuanming is ordered to eliminate a temple where Huijue is guarding the sacred scriptures.
+          </p>
+          <p class="text-gray-300">
+            The film explores themes of conflict, friendship, and the integration of different philosophies, culminating in the creation of the Yungang Grottoes as a symbol of harmony between Buddhism and Taoism.
+          </p>
+        </div>
+        <div>
+          <h3 class="text-2xl font-bold mb-6 text-primary">Core Concepts</h3>
+          <ul class="space-y-3 text-gray-300">
+            <li class="flex items-start">
+              <i class="fa fa-check-circle text-primary mt-1 mr-3"></i>
+              <span><strong>Theme:</strong> Conflict and integration of different civilizations</span>
+            </li>
+            <li class="flex items-start">
+              <i class="fa fa-check-circle text-primary mt-1 mr-3"></i>
+              <span><strong>Perspective:</strong> Told through Xuanming's eyes</span>
+            </li>
+            <li class="flex items-start">
+              <i class="fa fa-check-circle text-primary mt-1 mr-3"></i>
+              <span><strong>Tone:</strong> Historical epic intertwined with personal destiny</span>
+            </li>
+            <li class="flex items-start">
+              <i class="fa fa-check-circle text-primary mt-1 mr-3"></i>
+              <span><strong>Style:</strong> Blend of realism and expressionism</span>
+            </li>
+            <li class="flex items-start">
+              <i class="fa fa-check-circle text-primary mt-1 mr-3"></i>
+              <span><strong>Duration:</strong> Approximately 3 minutes 30 seconds</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- 故事内容 -->
+      <div class="mb-20">
+        <h3 class="text-2xl font-bold mb-8 text-center text-primary">Story Summary</h3>
+        <div class="bg-secondary/50 p-8 rounded-xl border border-primary/20">
+          <p class="mb-4 text-gray-300">
+            During the reign of Emperor Taiwu of the Northern Wei Dynasty, Cui Hao, a powerful minister who believed in Taoism, formed an opposing camp with the Buddhist monk Tanyao. Taoist Xuanming and monk Huijue were originally brothers, but because of this dispute between Buddhism and Taoism, they were each their masters.
+          </p>
+          <p class="mb-4 text-gray-300">
+            When Emperor Taiwu listened to Cui Hao's slander and issued an edict to destroy the Buddha, setting off a bloody storm, Xuanming, who was ordered to eliminate the temple, met Huijue, who was assigned to guard the scriptures, in front of the Buddha hall.
+          </p>
+          <p class="mb-4 text-gray-300">
+            In the end, Xuanming secretly let Huijue go, but he was imprisoned. Soon Emperor Taiwu and Cui Hao died one after another, and the new emperor revived Buddhism. The brothers who survived the catastrophe reunited in the ruins, and the battle for doctrine was nothing more than a pawn of power, and the real road lay in integration.
+          </p>
+          <p class="text-gray-300">
+            When the new emperor ordered Tan Yao to excavate the Yungang Grottoes, Xuanming and Huijue joined hands to present a fusion plan: using Taoist feng shui to locate and borrow Buddhist statues of compassion. The Yungang Grottoes they jointly supervised not only had the solemnity of the Buddha, but also the Taoist immortal bones, and finally became an immortal monument of the integration of Buddhism and Taoism.
+          </p>
+        </div>
+      </div>
+
+      <!-- 世界观 -->
+      <div class="mb-20">
+        <h3 class="text-2xl font-bold mb-8 text-center text-primary">World Outlook</h3>
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="bg-secondary/50 p-6 rounded-xl border border-primary/20 card-hover">
+            <h4 class="text-xl font-bold mb-4 text-primary">Historical Background</h4>
+            <p class="text-gray-300">Based on the Northern Wei Dynasty (Great Wei Dynasty) in Chinese history, a period of ethnic integration and religious conflict.</p>
+          </div>
+          <div class="bg-secondary/50 p-6 rounded-xl border border-primary/20 card-hover">
+            <h4 class="text-xl font-bold mb-4 text-primary">Ruling Class</h4>
+            <p class="text-gray-300">The Tuoba tribe (Xianbei) ruled over a majority Han population, along with Xiongnu, Qiang, and Di ethnic groups.</p>
+          </div>
+          <div class="bg-secondary/50 p-6 rounded-xl border border-primary/20 card-hover">
+            <h4 class="text-xl font-bold mb-4 text-primary">Key Figure</h4>
+            <p class="text-gray-300">Emperor Taiwu (Tuoba Tao), a military genius who initially suppressed Buddhism but whose grandson later revived it.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 分镜列表 -->
+      <div>
+        <h3 class="text-2xl font-bold mb-8 text-center text-primary">Shot List</h3>
+        <div class="space-y-6">
+          <div class="bg-secondary/50 p-6 rounded-xl border border-primary/20">
+            <h4 class="text-xl font-bold mb-3 text-primary">Opening (0:00-0:20)</h4>
+            <p class="text-gray-300">Dusk at the back hills of Longxing Temple. Xuanming stands alone on a cliff edge, clutching the "Admonitions on Blending the Qi" scroll, gazing down at the temple below.</p>
+          </div>
+          
+          <div class="bg-secondary/50 p-6 rounded-xl border border-primary/20">
+            <h4 class="text-xl font-bold mb-3 text-primary">Act I: Dilemma and Conflict (0:20-1:30)</h4>
+            <p class="text-gray-300">Flashbacks show Xuanming and Huijue's childhood together, their master's final teachings, and their eventual separation into different religious paths. Xuanming is jolted from his memories by the sound of army horns.</p>
+          </div>
+          
+          <div class="bg-secondary/50 p-6 rounded-xl border border-primary/20">
+            <h4 class="text-xl font-bold mb-3 text-primary">Act II: Confrontation at Longxing Temple (1:30-2:30)</h4>
+            <p class="text-gray-300">Xuanming leads soldiers into the temple. Before the scripture depository, he faces Huijue who is blocking the door. Their confrontation forces Xuanming to question what he is truly fighting for.</p>
+          </div>
+          
+          <div class="bg-secondary/50 p-6 rounded-xl border border-primary/20">
+            <h4 class="text-xl font-bold mb-3 text-primary">Act III: Imprisonment and Rebirth (2:30-3:15)</h4>
+            <p class="text-gray-300">Xuanming secretly allows Huijue and the monks to escape with the scriptures. He is imprisoned for his actions. Years later, Huijue returns to free him after Buddhism is revived.</p>
+          </div>
+          
+          <div class="bg-secondary/50 p-6 rounded-xl border border-primary/20">
+            <h4 class="text-xl font-bold mb-3 text-primary">Epilogue: Blending and Realisation (3:15-3:30)</h4>
+            <p class="text-gray-300">The Yungang Grottoes stand majestic. Two white-haired old men sit together, having realised that Buddhism and Taoism both reside within the human heart.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 制作过程 -->
+  <section id="process" class="py-20 bg-secondary">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-16 text-primary">Production Process</h2>
+      
+      <div class="space-y-20">
+        <!-- 角色设计与建模 -->
+        <div>
+          <h3 class="text-2xl font-bold mb-8 text-center">Character Design & Modelling</h3>
+          <div class="grid md:grid-cols-2 gap-12 items-center">
+            <div>
+              <p class="mb-4 text-gray-300">
+                The character design process began with extensive research into historical clothing and artistic styles from the Northern Wei Dynasty. I studied references from games like "Clash of Clans" to understand stylised proportions and silhouettes.
+              </p>
+              <p class="mb-4 text-gray-300">
+                Under the guidance of my professor, I worked on volumetric analysis and character emotional analysis. I initially had issues with character proportions, which I revised based on feedback.
+              </p>
+              <p class="text-gray-300">
+                I used ZBrush for high-poly sculpting, creating detailed models for both Xuanming and Huijue. This included sculpting facial features, clothing folds, and decorative elements.
+              </p>
+            </div>
+             <div class="grid grid-cols-2 gap-4">
+              <img src="img1.png" alt="Character Sculpting" class="rounded-lg border border-primary/20">
+              <img src="img2.png" alt="Character Design" class="rounded-lg border border-primary/20">
+              <img src="img3.png" alt="3D Modelling" class="rounded-lg border border-primary/20">
+              <img src="img4.png" alt="ZBrush Work" class="rounded-lg border border-primary/20">
+            </div>
+          </div>
+        </div>
+
+        <!-- 拓扑与UV -->
+        <div>
+          <h3 class="text-2xl font-bold mb-8 text-center">Topology & UV Unwrapping</h3>
+          <div class="grid md:grid-cols-2 gap-12 items-center">
+            <div class="grid grid-cols-2 gap-4 order-2 md:order-1">
+             <img src="img5.png" alt="Topology" class="rounded-lg border border-primary/20">
+             <img src="img6.png" alt="UV Unwrapping" class="rounded-lg border border-primary/20">
+             <img src="img7.png" alt="Maya Work" class="rounded-lg border border-primary/20">
+             <img src="img8.png" alt="UV Layout" class="rounded-lg border border-primary/20">
+            </div>
+            <div class="order-1 md:order-2">
+              <p class="mb-4 text-gray-300">
+                After completing the high-poly sculpts, I unified the meshes and exported them to Maya for retopology. This involved creating clean, efficient topology suitable for animation.
+              </p>
+              <p class="mb-4 text-gray-300">
+                I then unwrapped the UVs, separating different material zones such as skin, clothing, metal embellishments, and leather elements. I had to rebuild the UVs multiple times based on professor feedback.
+              </p>
+              <p class="text-gray-300">
+                During this process, I encountered issues with mesh normals and tiny triangles that prevented proper normal computation. I resolved these by cleaning up the models and averaging normals.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 材质制作 -->
+        <div>
+          <h3 class="text-2xl font-bold mb-8 text-center">Texturing & Materials</h3>
+          <div class="grid md:grid-cols-2 gap-12 items-center">
+            <div>
+              <p class="mb-4 text-gray-300">
+                I used Substance 3D Painter to create realistic materials for the characters. I employed fill layers with masks to paint and adjust textures for each surface.
+              </p>
+              <p class="mb-4 text-gray-300">
+                I experimented with the software's built-in texture baking and generation tools to create smudges and wear effects in shadowed areas, adding more texture and realism to the models.
+              </p>
+              <p class="text-gray-300">
+                I created separate materials for different elements: fabric for the robes, leather for belts and accessories, metal for decorative elements, and skin for the characters' faces and hands.
+              </p>
+            </div>
+            <div class="grid grid-cols-2 gap-4">
+               <img src="img9.png" alt="Texturing" class="rounded-lg border border-primary/20">
+               <img src="img10.png" alt="Substance Painter" class="rounded-lg border border-primary/20">
+               <img src="img11.png" alt="Material Work" class="rounded-lg border border-primary/20">
+               <img src="img12.png" alt="Texture Maps" class="rounded-lg border border-primary/20">
+           </div>
+          </div>
+        </div>
+
+        <!-- 绑定与表情 -->
+        <div>
+          <h3 class="text-2xl font-bold mb-8 text-center">Rigging & Facial Expressions</h3>
+          <div class="grid md:grid-cols-2 gap-12 items-center">
+            <div class="grid grid-cols-2 gap-4 order-2 md:order-1">
+               <img src="img13.png" alt="Rigging" class="rounded-lg border border-primary/20">
+               <img src="img14.png" alt="Skeleton" class="rounded-lg border border-primary/20">
+               <img src="img15.png" alt="Facial Expressions" class="rounded-lg border border-primary/20">
+               <img src="img16.png" alt="Blend Shapes" class="rounded-lg border border-primary/20">
+               </div>
+            <div class="order-1 md:order-2">
+              <p class="mb-4 text-gray-300">
+                I created the character skeletons and accompanying controllers in Maya. I encountered issues where bones disappeared during saving, requiring me to rebuild from earlier versions.
+              </p>
+              <p class="mb-4 text-gray-300">
+                Under Professor Wright's guidance, I resolved issues with clothing movement and incomplete weighting. I also experimented with creating facial expressions using blend shapes.
+              </p>
+              <p class="text-gray-300">
+                Initially, I used the professor's method of copying models and applying morphs, but I later found a more efficient method using only the Morph Blender to create keyframe expressions.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 场景制作 -->
+        <div>
+          <h3 class="text-2xl font-bold mb-8 text-center">Scene Creation</h3>
+          <div class="grid md:grid-cols-2 gap-12 items-center">
+            <div>
+              <p class="mb-4 text-gray-300">
+                I created two main scenes for the animation: Longxing Temple where the confrontation takes place, and the ancient prison cell where Xuanming is imprisoned.
+              </p>
+              <p class="mb-4 text-gray-300">
+                For the temple, I used extrude and copy tools to create intricate mortise-and-tenon joints and added a simple roof. I downloaded free textures with height maps for the roof tiles and wood.
+              </p>
+              <p class="text-gray-300">
+                I also created props such as masks, staffs, and jade pendants. For simpler items like the Zen staff and jade pendant, I mainly used Maya's Arnold Universal Materials presets.
+              </p>
+            </div>
+            <div class="grid grid-cols-2 gap-4">
+              <img src="img17.png" alt="Temple Scene" class="rounded-lg border border-primary/20">
+              <img src="img18.png" alt="Prison Cell" class="rounded-lg border border-primary/20">
+              <img src="img19.png" alt="Props" class="rounded-lg border border-primary/20">
+              <img src="img20.png" alt="Environment" class="rounded-lg border border-primary/20">
+            </div>
+          </div>
+        </div>
+
+        <!-- 渲染与后期 -->
+        <div>
+          <h3 class="text-2xl font-bold mb-8 text-center">Rendering & Post-Production</h3>
+          <div class="grid md:grid-cols-2 gap-12 items-center">
+            <<div class="grid grid-cols-2 gap-4 order-2 md:order-1">
+              <img src="img21.png" alt="Rendering" class="rounded-lg border border-primary/20">
+              <img src="img22.png" alt="Lighting" class="rounded-lg border border-primary/20">
+              <img src="img23.png" alt="Premiere Pro" class="rounded-lg border border-primary/20">
+              <img src="img24.png" alt="Post-Production" class="rounded-lg border border-primary/20">
+             </div>
+            <div class="order-1 md:order-2">
+              <p class="mb-4 text-gray-300">
+                I rendered the animation at 2K resolution using Arnold renderer. I encountered numerous issues during rendering, including error messages and lighting problems where backlit characters appeared too dark.
+              </p>
+              <p class="mb-4 text-gray-300">
+                I imported the rendered images into Premiere Pro to compile the video. I adjusted colour curves, added a nostalgic effect, and used adjustment layers to lower saturation.
+              </p>
+              <p class="text-gray-300">
+                I added voiceovers recorded by a friend with voice acting experience, sound effects, and music. I also created subtitles, opening credits, and closing credits.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 技能 -->
+  <section id="skills" class="py-20 bg-dark">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-16 text-primary">Technical Skills</h2>
+      
+      <div class="grid md:grid-cols-2 gap-12">
+        <div>
+          <h3 class="text-2xl font-bold mb-8 text-center">3D Software</h3>
+          <div class="grid grid-cols-2 gap-4">
+            <div class="bg-secondary/50 p-4 rounded-lg border border-primary/20 text-center card-hover">
+              <i class="fa fa-cube text-3xl text-primary mb-2"></i>
+              <h4 class="font-bold">Maya</h4>
+              <p class="text-sm text-gray-400">Modelling, Rigging, Animation, Rendering</p>
+            </div>
+            <div class="bg-secondary/50 p-4 rounded-lg border border-primary/20 text-center card-hover">
+              <i class="fa fa-paint-brush text-3xl text-primary mb-2"></i>
+              <h4 class="font-bold">ZBrush</h4>
+              <p class="text-sm text-gray-400">High-Poly Sculpting, Detailing</p>
+            </div>
+            <div class="bg-secondary/50 p-4 rounded-lg border border-primary/20 text-center card-hover">
+              <i class="fa fa-image text-3xl text-primary mb-2"></i>
+              <h4 class="font-bold">Substance 3D Painter</h4>
+              <p class="text-sm text-gray-400">Texturing, Material Creation</p>
+            </div>
+            <div class="bg-secondary/50 p-4 rounded-lg border border-primary/20 text-center card-hover">
+              <i class="fa fa-film text-3xl text-primary mb-2"></i>
+              <h4 class="font-bold">Arnold</h4>
+              <p class="text-sm text-gray-400">Rendering, Lighting</p>
+            </div>
+          </div>
+        </div>
+        
+        <div>
+          <h3 class="text-2xl font-bold mb-8 text-center">2D & Post-Production</h3>
+          <div class="grid grid-cols-2 gap-4">
+            <div class="bg-secondary/50 p-4 rounded-lg border border-primary/20 text-center card-hover">
+              <i class="fa fa-picture-o text-3xl text-primary mb-2"></i>
+              <h4 class="font-bold">Photoshop</h4>
+              <p class="text-sm text-gray-400">Concept Art, Textures, Posters</p>
+            </div>
+            <div class="bg-secondary/50 p-4 rounded-lg border border-primary/20 text-center card-hover">
+              <i class="fa fa-video-camera text-3xl text-primary mb-2"></i>
+              <h4 class="font-bold">Premiere Pro</h4>
+              <p class="text-sm text-gray-400">Video Editing, Colour Grading</p>
+            </div>
+            <div class="bg-secondary/50 p-4 rounded-lg border border-primary/20 text-center card-hover">
+              <i class="fa fa-scissors text-3xl text-primary mb-2"></i>
+              <h4 class="font-bold">剪映</h4>
+              <p class="text-sm text-gray-400">Subtitles, Audio Editing</p>
+            </div>
+            <div class="bg-secondary/50 p-4 rounded-lg border border-primary/20 text-center card-hover">
+              <i class="fa fa-file-powerpoint-o text-3xl text-primary mb-2"></i>
+              <h4 class="font-bold">PowerPoint</h4>
+              <p class="text-sm text-gray-400">Presentations, Documentation</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="mt-16">
+        <h3 class="text-2xl font-bold mb-8 text-center">Other Skills</h3>
+        <div class="flex flex-wrap justify-center gap-4">
+          <span class="bg-secondary/50 px-6 py-3 rounded-full border border-primary/20">Character Design</span>
+          <span class="bg-secondary/50 px-6 py-3 rounded-full border border-primary/20">Storyboarding</span>
+          <span class="bg-secondary/50 px-6 py-3 rounded-full border border-primary/20">Topology</span>
+          <span class="bg-secondary/50 px-6 py-3 rounded-full border border-primary/20">UV Unwrapping</span>
+          <span class="bg-secondary/50 px-6 py-3 rounded-full border border-primary/20">Rigging</span>
+          <span class="bg-secondary/50 px-6 py-3 rounded-full border border-primary/20">Facial Animation</span>
+          <span class="bg-secondary/50 px-6 py-3 rounded-full border border-primary/20">Lighting</span>
+          <span class="bg-secondary/50 px-6 py-3 rounded-full border border-primary/20">Sound Design</span>
+          <span class="bg-secondary/50 px-6 py-3 rounded-full border border-primary/20">Problem Solving</span>
+          <span class="bg-secondary/50 px-6 py-3 rounded-full border border-primary/20">Time Management</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 反思与总结 -->
+  <section class="py-20 bg-secondary">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-16 text-primary">Reflection & Critical Analysis</h2>
+      
+      <div class="space-y-8 text-gray-300">
+        <div>
+          <h3 class="text-2xl font-bold mb-4 text-primary">Project Strengths</h3>
+          <p class="mb-4">
+            One of the project's key strengths lies in the originality of its story concept and its cultural depth. Rather than creating a traditional fantasy animation, I based the narrative on the historical conflict between Buddhism and Taoism during the Northern Wei dynasty. This imbued the animation with deeper thematic resonance and allowed me to explore themes such as conflict, coexistence, and the fusion of philosophies.
+          </p>
+          <p>
+            The emphasis on the emotional relationship between Xuanming and Huijue also made the story more compelling and resonant. I believe that the use of colour gradients, lighting, and close-up shots successfully conveyed the protagonist's inner turmoil and enhanced the film's emotional atmosphere.
+          </p>
+        </div>
+        
+        <div>
+          <h3 class="text-2xl font-bold mb-4 text-primary">Technical Improvements</h3>
+          <p class="mb-4">
+            During the project, I learnt how to sculpt detailed character models in ZBrush, create topology and UVs in Maya, and produce materials in Substance 3D Painter. My understanding of rigging and facial deformation also improved significantly.
+          </p>
+          <p>
+            Initially, I relied heavily on tutorials and reference materials, but over time, I gradually became able to solve problems independently. For instance, when encountering errors with UV imports or rigging, I would combine online searches, AI tools, and feedback from my mentor to find solutions. This process strengthened my problem-solving and adaptability skills.
+          </p>
+        </div>
+        
+        <div>
+          <h3 class="text-2xl font-bold mb-4 text-primary">Areas for Improvement</h3>
+          <p class="mb-4">
+            One major issue was time management and workflow organisation. As I spent a considerable amount of time adjusting character proportions, rebuilding UV maps, and rectifying rigging issues, the post-production phase became rushed. Consequently, certain parts of the animation lacked refinement, particularly in terms of character movement and facial animation.
+          </p>
+          <p class="mb-4">
+            Another shortcoming was the inconsistency in technical quality. For instance, lighting and rendering posed significant challenges during production. Some rendered scenes were considerably darker than anticipated, particularly in backlit shots. Similarly, due to equipment limitations and recording conditions, the audio quality of some recordings was inconsistent.
+          </p>
+          <p>
+            Furthermore, I realised that during the early conceptual phase, I relied too heavily on external references and existing designs. Through my mentor's feedback, I gradually came to recognise that drawing inspiration from references is more important than directly copying visual language.
+          </p>
+        </div>
+        
+        <div>
+          <h3 class="text-2xl font-bold mb-4 text-primary">Future Plans</h3>
+          <p>
+            Were I to continue this project, I would prioritise improving animation quality, lip-sync accuracy, and environmental storytelling. I would also draw up a more comprehensive production plan, clearly defining milestones for each stage to avoid technical bottlenecks during post-production. Furthermore, I would like to experiment with more advanced rendering techniques, such as cinematic lighting setups and particle effects, to create a more intense visual atmosphere.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系方式 -->
+  <section id="contact" class="py-20 bg-dark">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h2 class="text-3xl md:text-4xl font-bold mb-8 text-primary">Get In Touch</h2>
+      <p class="text-xl mb-12 text-gray-300">
+        I'm currently looking for opportunities in 3D animation. Feel free to contact me if you'd like to collaborate or have any questions about my work.
+      </p>
+      
+      <div class="grid md:grid-cols-3 gap-8 mb-12">
+        <a href="mailto:229874832@qq.com" class="bg-secondary/50 p-6 rounded-xl border border-primary/20 card-hover">
+          <i class="fa fa-envelope text-4xl text-primary mb-4"></i>
+          <h3 class="text-xl font-bold mb-2">Email</h3>
+          <p class="text-gray-400">229874832@qq.com</p>
+        </a>
+        
+        <div class="bg-secondary/50 p-6 rounded-xl border border-primary/20 card-hover">
+          <i class="fa fa-phone text-4xl text-primary mb-4"></i>
+          <h3 class="text-xl font-bold mb-2">Phone</h3>
+          <p class="text-gray-400">+86 18816469128 (CN)</p>
+          <p class="text-gray-400">+44 07421038306 (UK)</p>
+        </div>
+        
+        <a href="https://youtu.be/X2MBkithsWw?si=rx6KAvPkdztp7_TS" target="_blank" class="bg-secondary/50 p-6 rounded-xl border border-primary/20 card-hover">
+          <i class="fa fa-youtube-play text-4xl text-primary mb-4"></i>
+          <h3 class="text-xl font-bold mb-2">YouTube</h3>
+          <p class="text-gray-400">Watch my animation</p>
+        </a>
+      </div>
+      
+      <a href="mailto:229874832@qq.com" class="bg-primary text-dark px-8 py-3 rounded-lg font-semibold hover:bg-primary/90 transition-colors inline-block">
+        Send Me an Email
+      </a>
+    </div>
+  </section>
+
+  <!-- 页脚 -->
+  <footer class="bg-secondary py-8 border-t border-primary/20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <p class="text-gray-400">
+        &copy; 2025 Luo Wanchen | 3D Animator Portfolio
+      </p>
+      <p class="text-gray-500 text-sm mt-2">
+        De Montfort University School of Animation | Specialism: 3D Animation
+      </p>
+    </div>
+  </footer>
+
+  <!-- 平滑滚动脚本 -->
+  <script>
+    // 平滑滚动到锚点
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          window.scrollTo({
+            top: target.offsetTop - 80,
+            behavior: 'smooth'
+          });
+        }
+      });
+    });
+
+    // 导航栏滚动效果
+    window.addEventListener('scroll', function() {
+      const nav = document.querySelector('nav');
+      if (window.scrollY > 50) {
+        nav.classList.add('bg-dark/95');
+        nav.classList.remove('bg-dark/90');
+      } else {
+        nav.classList.add('bg-dark/90');
+        nav.classList.remove('bg-dark/95');
+      }
+    });
+  </script>
+</body>
+</html>
